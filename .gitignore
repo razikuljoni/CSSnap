@@ -21,6 +21,7 @@ build/
 
 # NestJS
 # Add NestJS-specific ignores here
+.next
 
 # macOS
 # Add macOS-specific ignores here
