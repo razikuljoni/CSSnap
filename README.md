@@ -6,7 +6,7 @@
 
 A curated collection of 50+ production-ready CSS effects with live interactive previews and one-click copy. Browse, preview, and copy any effect into your project in seconds.
 
-[Live Demo](https://cssnap.vercel.app) · [Report a Bug](https://github.com/YOUR_USERNAME/cssnap/issues) · [Request an Effect](https://github.com/YOUR_USERNAME/cssnap/issues)
+[Live Demo](https://cssnap-beta.vercel.app) · [Report a Bug](https://github.com/YOUR_USERNAME/cssnap/issues) · [Request an Effect](https://github.com/YOUR_USERNAME/cssnap/issues)
 
 </div>
 
@@ -142,7 +142,7 @@ CSSnap is built with Next.js and deploys seamlessly to [Vercel](https://vercel.c
 2. Go to [vercel.com/new](https://vercel.com/new)
 3. Import your `cssnap` repository
 4. Vercel auto-detects Next.js — click **Deploy**
-5. Your site will be live at `cssnap.vercel.app` (or your custom domain)
+5. Your site will be live at `cssnap-beta.vercel.app` (or your custom domain)
 
 **Option 2: Via Vercel CLI**
 

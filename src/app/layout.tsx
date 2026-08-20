@@ -15,6 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://cssnap-beta.vercel.app"),
   title: "CSSnap — Beautiful CSS Effects, Ready to Copy",
   description:
     "CSSnap is a curated collection of 50+ production-ready CSS effects with live interactive previews and one-click copy. Find hover effects, animations, gradients, text effects, shadows, borders, and more — all copy-paste ready for your next project.",
@@ -41,6 +42,7 @@ export const metadata: Metadata = {
     title: "CSSnap — Beautiful CSS Effects, Ready to Copy",
     description:
       "50+ production-ready CSS effects with live previews. Browse, preview, and copy in one click.",
+    url: "https://cssnap-beta.vercel.app",
     type: "website",
     siteName: "CSSnap",
   },
