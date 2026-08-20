@@ -1,0 +1,92 @@
+# Generated .gitignore file for: Node, React, NestJS, macOS, npm, Webpack, Yarn, Next.js, TypeScript, VSCode, Vite, Babel, Rollup, MongoDB, PostgreSQL, MySQL, SQLite, Docker
+# Created with FOSSA's DevOps Tools
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+.env
+.DS_Store
+dist/
+.cache/
+coverage/
+
+# React
+node_modules/
+build/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# NestJS
+# Add NestJS-specific ignores here
+
+# macOS
+# Add macOS-specific ignores here
+
+# npm
+# Add npm-specific ignores here
+
+# Webpack
+# Add Webpack-specific ignores here
+
+# Yarn
+# Add Yarn-specific ignores here
+
+# Next.js
+# Add Next.js-specific ignores here
+
+# TypeScript
+# Add TypeScript-specific ignores here
+
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Vite
+# Add Vite-specific ignores here
+
+# Babel
+# Add Babel-specific ignores here
+
+# Rollup
+# Add Rollup-specific ignores here
+
+# MongoDB
+# Add MongoDB-specific ignores here
+
+# PostgreSQL
+# Add PostgreSQL-specific ignores here
+
+# MySQL
+# Add MySQL-specific ignores here
+
+# SQLite
+# Add SQLite-specific ignores here
+
+# Docker
+docker-compose.override.yml
+Dockerfile.override
+.dockerignore
+
+# Common
+.DS_Store
+Thumbs.db
+*.log
+*.bak
+*.tmp
+*.swp
+*~
+
+# IDE and editor generated files
+.idea/
+*.sublime-*
+
+# Local environment files
+.env
+.env.local
+.env.*.local
